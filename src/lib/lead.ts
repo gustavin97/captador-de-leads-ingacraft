@@ -1,6 +1,7 @@
 import { serviceName, type ServiceId } from "../data/offers";
 
 export const WHATSAPP_NUMBER = "554499659801";
+export const WHATSAPP_DISPLAY = "+55 (44) 9965-9801";
 
 export type Lead = {
   name: string;
