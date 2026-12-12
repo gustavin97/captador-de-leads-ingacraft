@@ -17,6 +17,10 @@ export default function LeadForm({ selectedService, onServiceChange }: Props) {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (name.trim().length < 2) {
+      setError("Informe seu nome para continuarmos.");
+      return;
+    }
     if (!selectedService) {
       setError("Escolha o tipo de projeto que você procura.");
       return;
