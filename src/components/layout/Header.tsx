@@ -30,7 +30,7 @@ export default function Header({ onContact }: { onContact: () => void }) {
             <a href="#por-que">Por que ter um site?</a>
             <a href="#faq">Dúvidas</a>
           </nav>
-          <button className="header-cta" onClick={onContact}>Quero meu projeto <ArrowUpRight size={16} /></button>
+          <button type="button" className="header-cta" onClick={onContact}>Quero meu projeto <ArrowUpRight size={16} /></button>
         </div>
       </header>
     </>
