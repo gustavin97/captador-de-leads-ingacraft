@@ -17,6 +17,7 @@ export default function Footer() {
         <div className="footer-navigation">
           <nav className="footer-links" aria-label="Links do rodapé">
             <h2>Explore</h2>
+            <a href="#por-que">Por que ter um site? <ArrowUpRight size={16} /></a>
             <a href="#ofertas">Ofertas <ArrowUpRight size={16} /></a>
             <a href="#como-funciona">Como funciona <ArrowUpRight size={16} /></a>
             <a href="#faq">Perguntas frequentes <ArrowUpRight size={16} /></a>
