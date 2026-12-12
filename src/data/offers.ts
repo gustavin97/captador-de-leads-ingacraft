@@ -65,6 +65,7 @@ export const offers: Offer[] = [
 ];
 
 export const CAMPAIGN_END = "30 de novembro de 2026";
+export const CAMPAIGN_END_SHORT = "30/11/2026";
 
 export const serviceName = (id: ServiceId) => offers.find((offer) => offer.id === id)?.title ?? id;
 
