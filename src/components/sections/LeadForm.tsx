@@ -37,7 +37,7 @@ export default function LeadForm({ selectedService, onServiceChange }: Props) {
       <form onSubmit={submit} className="lead-form">
         <div className="field-row">
           <label>Seu nome<input type="text" name="name" autoComplete="name" placeholder="Como podemos te chamar?" value={name} onChange={(event) => setName(event.target.value)} required minLength={2} maxLength={80} /></label>
-          <label>WhatsApp<input type="tel" name="phone" autoComplete="tel" inputMode="tel" placeholder="(44) 99999-9999" value={phone} onChange={(event) => setPhone(event.target.value)} required aria-invalid={!!error && error.includes("WhatsApp")} /></label>
+          <label>WhatsApp<input type="tel" name="phone" autoComplete="tel" inputMode="tel" placeholder="(44) 99999-9999" value={phone} onChange={(event) => setPhone(event.target.value)} required maxLength={20} aria-invalid={!!error && error.includes("WhatsApp")} /></label>
         </div>
         <label>Nome da empresa ou negócio<input type="text" name="company" autoComplete="organization" placeholder="Qual é a sua marca?" value={company} onChange={(event) => setCompany(event.target.value)} required maxLength={100} /></label>
         <label>O que você precisa?<select name="service" required value={selectedService} onChange={(event) => onServiceChange(event.target.value as ServiceId | "")}><option value="">Selecione uma opção</option>{offers.map((offer) => <option value={offer.id} key={offer.id}>{offer.title} — {formatPrice(offer.price)}</option>)}</select></label>
