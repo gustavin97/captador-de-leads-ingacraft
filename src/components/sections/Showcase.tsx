@@ -36,7 +36,7 @@ export default function Showcase({ onContact }: { onContact: () => void }) {
             <li><Check size={16} /> Válido até 30 de novembro de 2026</li>
             <li><Check size={16} /> Funciona no computador e no celular</li>
           </ul>
-          <button onClick={onContact} className="button button-lime">Quero meu projeto com 50% OFF <ArrowUpRight size={19} /></button>
+          <button type="button" onClick={onContact} className="button button-lime">Quero meu projeto com 50% OFF <ArrowUpRight size={19} /></button>
         </div>
         <div className="showcase-art">
           <div className="showcase-orbit orbit-one" /><div className="showcase-orbit orbit-two" />
