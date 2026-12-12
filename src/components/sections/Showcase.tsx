@@ -20,6 +20,7 @@ export default function Showcase({ onContact }: { onContact: () => void }) {
   const [active, setActive] = useState(0);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const timer = window.setInterval(() => setActive((current) => (current + 1) % projects.length), 3000);
     return () => window.clearInterval(timer);
   }, []);
